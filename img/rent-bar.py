@@ -11,6 +11,7 @@ levels = {
     "01-no-players-found": (410, 25),
     "02-cant-reach-the-back-office": (435, 40),
     "03-one-port-three-computers": (475, 45),
+    "04-rachel-cant-see-the-x-rays": (520, 70),
 }
 
 W, H = 600, 96

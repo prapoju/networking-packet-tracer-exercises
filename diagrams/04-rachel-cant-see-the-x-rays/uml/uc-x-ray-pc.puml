@@ -1,0 +1,11 @@
+@startuml uc-x-ray-pc
+' Purpose of the X-ray computer.
+left to right direction
+actor "Dentist" as D
+rectangle "X-ray computer" {
+  usecase "Take X-rays of a patient's teeth" as UC1
+  usecase "Compare X-rays from different visits" as UC2
+}
+D --> UC1
+D --> UC2
+@enduml

@@ -1,0 +1,11 @@
+@startuml uc-rachel-pc
+' Purpose of Rachel's computer.
+left to right direction
+actor "Receptionist" as R
+rectangle "Rachel's computer" {
+  usecase "Book and change appointments" as UC1
+  usecase "Send X-ray copies to patients and insurers" as UC2
+}
+R --> UC1
+R --> UC2
+@enduml

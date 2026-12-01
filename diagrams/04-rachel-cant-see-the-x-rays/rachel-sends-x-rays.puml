@@ -1,0 +1,14 @@
+@startuml rachel-sends-x-rays
+' How Rachel sends a patient a copy of their X-rays today.
+|Rachel|
+start
+:A patient asks for a copy of their X-rays;
+:Takes a USB stick to the treatment room;
+:Waits outside if Megan is with a patient;
+|X-ray computer|
+:Copies the X-rays onto the USB stick;
+|Rachel|
+:Walks back to the front desk;
+:Emails the copy from Rachel's computer;
+stop
+@enduml

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" width="900" height="200" font-family="Comic Sans MS, Comic Neue, Chalkboard SE, cursive" stroke-linejoin="round" stroke-linecap="round">
+  <svg x="0" y="0" width="300" height="200">
+    <rect width="300" height="200" fill="#4cc9f0"/>
+    <g transform="translate(-11 -50) scale(0.8)"><g stroke="#000" stroke-width="4">
+      <rect x="176" y="300" width="22" height="55" fill="#1d4ed8"/>
+      <rect x="204" y="300" width="22" height="55" fill="#1d4ed8"/>
+      <ellipse cx="184" cy="360" rx="18" ry="9" fill="#fff"/>
+      <ellipse cx="220" cy="360" rx="18" ry="9" fill="#fff"/>
+      <rect x="148" y="215" width="22" height="75" rx="10" fill="#f77f00"/>
+      <circle cx="159" cy="295" r="10" fill="#c68642"/>
+      <rect x="232" y="215" width="22" height="75" rx="10" fill="#f77f00"/>
+      <circle cx="243" cy="295" r="10" fill="#c68642"/>
+      <rect x="164" y="205" width="74" height="100" rx="14" fill="#f77f00"/>
+      <rect x="192" y="190" width="18" height="18" fill="#c68642"/>
+      
+      <circle cx="201" cy="160" r="34" fill="#c68642"/>
+      <path d="M167 155 Q165 120 201 122 Q240 120 236 155 Q228 138 218 146 Q210 132 198 144 Q186 132 178 148 Z" fill="#2b2118"/>
+      <rect x="178" y="262" width="46" height="26" rx="6" fill="#e36414"/>
+    </g>
+    <circle cx="190" cy="162" r="4" fill="#000"/>
+    <circle cx="213" cy="162" r="4" fill="#000"/>
+    <path d="M190 183 L212 183" fill="none" stroke="#000" stroke-width="3"/></g>
+    <rect x="0" y="150" width="300" height="50" fill="#fff" stroke="#000" stroke-width="3"/>
+    <text x="150" y="171" font-size="16" font-weight="bold" fill="#000" text-anchor="middle">JAX</text>
+    <text x="150" y="188" font-size="12" fill="#333" text-anchor="middle">you</text>
+  </svg>
+  <svg x="300" y="0" width="300" height="200">
+    <rect width="300" height="200" fill="#fee440"/>
+    <g transform="translate(-11 -50) scale(0.8)"><g stroke="#000" stroke-width="4">
+      <circle cx="201" cy="118" r="16" fill="#1b1b1b"/>
+      <rect x="176" y="300" width="22" height="55" fill="#00b4d8"/>
+      <rect x="204" y="300" width="22" height="55" fill="#00b4d8"/>
+      <ellipse cx="184" cy="360" rx="18" ry="9" fill="#fff"/>
+      <ellipse cx="220" cy="360" rx="18" ry="9" fill="#fff"/>
+      <rect x="148" y="215" width="22" height="75" rx="10" fill="#00b4d8"/>
+      <circle cx="159" cy="295" r="10" fill="#8d5524"/>
+      <rect x="232" y="215" width="22" height="75" rx="10" fill="#00b4d8"/>
+      <circle cx="243" cy="295" r="10" fill="#8d5524"/>
+      <rect x="164" y="205" width="74" height="100" rx="14" fill="#00b4d8"/>
+      <rect x="192" y="190" width="18" height="18" fill="#8d5524"/>
+      <circle cx="201" cy="160" r="34" fill="#8d5524"/>
+      <path d="M167 160 Q163 122 201 124 Q239 122 235 160 Q230 140 201 140 Q172 140 167 160 Z" fill="#1b1b1b"/>
+    </g>
+    <circle cx="190" cy="164" r="4" fill="#000"/>
+    <circle cx="213" cy="164" r="4" fill="#000"/>
+    <path d="M191 181 Q201 186 211 181" fill="none" stroke="#000" stroke-width="3"/></g>
+    <rect x="0" y="150" width="300" height="50" fill="#fff" stroke="#000" stroke-width="3"/>
+    <text x="150" y="171" font-size="16" font-weight="bold" fill="#000" text-anchor="middle">MEGAN</text>
+    <text x="150" y="188" font-size="12" fill="#333" text-anchor="middle">dentist, runs Harbor Hill Dental</text>
+  </svg>
+  <svg x="600" y="0" width="300" height="200">
+    <rect width="300" height="200" fill="#ffadad"/>
+    <g transform="translate(-11 -50) scale(0.8)"><g stroke="#000" stroke-width="4">
+      <path d="M163 160 Q160 118 201 120 Q242 118 239 160 L244 215 L158 215 Z" fill="#ffbe0b"/>
+      <rect x="176" y="300" width="22" height="55" fill="#264653"/>
+      <rect x="204" y="300" width="22" height="55" fill="#264653"/>
+      <ellipse cx="184" cy="360" rx="18" ry="9" fill="#fff"/>
+      <ellipse cx="220" cy="360" rx="18" ry="9" fill="#fff"/>
+      <rect x="148" y="215" width="22" height="75" rx="10" fill="#9d4edd"/>
+      <circle cx="159" cy="295" r="10" fill="#f1c27d"/>
+      <rect x="232" y="215" width="22" height="75" rx="10" fill="#9d4edd"/>
+      <circle cx="243" cy="295" r="10" fill="#f1c27d"/>
+      <rect x="164" y="205" width="74" height="100" rx="14" fill="#9d4edd"/>
+      <rect x="192" y="190" width="18" height="18" fill="#f1c27d"/>
+      <circle cx="201" cy="160" r="34" fill="#f1c27d"/>
+      <path d="M167 158 Q165 124 201 126 Q237 124 235 158 Q226 136 201 138 Q176 136 167 158 Z" fill="#ffbe0b"/>
+    </g>
+    <circle cx="190" cy="164" r="4" fill="#000"/>
+    <circle cx="213" cy="164" r="4" fill="#000"/>
+    <path d="M191 181 Q201 186 211 181" fill="none" stroke="#000" stroke-width="3"/></g>
+    <rect x="0" y="150" width="300" height="50" fill="#fff" stroke="#000" stroke-width="3"/>
+    <text x="150" y="171" font-size="16" font-weight="bold" fill="#000" text-anchor="middle">RACHEL</text>
+    <text x="150" y="188" font-size="12" fill="#333" text-anchor="middle">receptionist at Harbor Hill Dental</text>
+  </svg>
+  <g stroke="#000" stroke-width="6" fill="none"><rect x="3" y="3" width="894" height="194"/><line x1="300" y1="0" x2="300" y2="200"/><line x1="600" y1="0" x2="600" y2="200"/></g>
+</svg>

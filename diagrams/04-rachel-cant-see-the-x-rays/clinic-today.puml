@@ -1,0 +1,14 @@
+@startuml clinic-today
+' Harbor Hill Dental today: Rachel's computer and the X-ray computer, not connected; the router still in its box.
+rectangle "Harbor Hill Dental" {
+  rectangle "Reception" {
+    node "Rachel's computer" as RPC
+    node "Router (in its box)" as R
+  }
+  rectangle "Treatment room" {
+    node "X-ray computer" as XPC
+  }
+}
+RPC -[hidden]right- R
+R -[hidden]right- XPC
+@enduml
