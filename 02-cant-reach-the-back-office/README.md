@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="../img/02-cant-reach-the-back-office/rent-bar.svg" width="500" alt="Rent bar: 435 of the 650 rent saved, plus 40 for this job">
+</p>
+
 # Context
 
 On Monday evening, Theo called. He owns Gull Point Tackle, a bait and tackle shop by the harbor, and Rosa had told him about you. His counter computer can't reach the computer in his back office. He offered 40 corins to come by the next morning. Rosa's 25 corins helped, but you're still 215 short of rent.
@@ -48,26 +52,21 @@ Several times an hour, a customer asks Ivy whether something is in stock. She tr
 - You can change anything on Ivy's computer.
 - The cable Theo ran stays. He won't buy anything else.
 
-## What Theo wants
-
-- From Ivy's computer, Theo's computer answers.
-- From Theo's computer, Ivy's computer answers.
-- A list of every IP address he could give a third computer later, so it can reach Theo's computer too. He doesn't want to call you, or wait for Owen, every time.
-
 # Your task
 
 * Make Ivy's computer and Theo's computer reach each other in Cisco Packet Tracer, using `PC-PT` for both. Set Theo's computer exactly as Owen's note says.
 * Prove it. Packet Tracer can't open Theo's spreadsheet, so the two computers answering each other is enough.
 * The list of possible Theo addresses.
 
-# What to deliver
+# Deliverables
 
-- `solution.pkt`, your Packet Tracer file, with the two computers working
-- `SOLUTION.md`, where you
-    1. Justify the settings you gave Ivy's computer.
-    2. Explain why the settings from the store didn't work, even though the cable was fine.
-    3. Give Theo his list of addresses, and explain how you worked it out.
-    4. (Optional) Write about your experiments.
+- `solution/pkt/solution.pkt`, your Packet Tracer file, with the two computers working
+- `solution/README.md`, where you
+    1. Show a screenshot from Packet Tracer that proves Theo's computer answers Ivy's computer, and one that proves Ivy's computer answers Theo's.
+    2. Justify the settings you gave Ivy's computer.
+    3. Explain why the settings from the store didn't work, even though the cable was fine.
+    4. Give Theo a list of every IP address he could give a third computer later, so it can reach his computer too. Explain how you worked it out. He doesn't want to call you, or wait for Owen, every time.
+    5. (Optional) Write about your experiments.
 
 # Useful material
 

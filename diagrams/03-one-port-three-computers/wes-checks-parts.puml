@@ -1,0 +1,14 @@
+@startuml wes-checks-parts
+' How Wes checks whether a spare part is in stock today.
+|Wes|
+start
+:Opens a reel and finds a broken part;
+:Writes the part number on a slip;
+:Walks to the back office;
+:Waits until Theo is free to look it up;
+|Theo's computer|
+:Shows the stock spreadsheet;
+|Wes|
+:Walks back to the bench with the answer;
+stop
+@enduml

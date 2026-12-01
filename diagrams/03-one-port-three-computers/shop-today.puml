@@ -1,0 +1,16 @@
+@startuml shop-today
+' Gull Point Tackle today: Ivy's computer cabled to Theo's computer, Wes's computer not connected, the switch still in its box.
+rectangle "Gull Point Tackle" {
+  rectangle "Repair bench" {
+    node "Wes's computer" as WPC
+  }
+  rectangle "Counter" {
+    node "Ivy's computer" as IPC
+    node "Switch (in its box)" as SW
+  }
+  rectangle "Back office" {
+    node "Theo's computer" as TPC
+  }
+}
+IPC -right- TPC : cable
+@enduml

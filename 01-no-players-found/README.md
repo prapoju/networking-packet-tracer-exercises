@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="../img/01-no-players-found/rent-bar.svg" width="500" alt="Rent bar: 410 of the 650 rent saved, plus 25 for this job">
+</p>
+
 # Context
 
 Three weeks after the flyers went up, your phone rang. It was Rosa, who had pulled a tab off your flyer at Marlow's Coffee. Her twins, Leo and Mia, have one computer each, and since the spring the two computers can't find each other. She offered 25 corins to come by on Saturday morning. You're still 240 short of rent.
@@ -40,23 +44,19 @@ Until the spring, both computers were plugged into the Coastline Telecom router 
 
 Rosa bought network cables at the hardware store, and that's everything she has. You can use any of them. She won't buy anything else, and she won't pay for the internet again.
 
-## What Rosa wants
-
-- From Leo's computer, Mia's computer answers.
-- From Mia's computer, Leo's computer answers.
-
 # Your task
 
 * Make Leo's computer and Mia's computer find each other again in Cisco Packet Tracer, using `PC-PT` for both.
 * Prove it. Packet Tracer can't run Tank Rally, so the two computers answering each other is enough. Rosa won't pay 25 corins for "I think it's fine now."
 
-# What to deliver
+# Deliverables
 
-- `solution.pkt`, your Packet Tracer file, with the two computers working
-- `SOLUTION.md`, where you
-    1. Justify the decisions you took to solve the problem and build the network.
-    2. (Optional) Show the things that caught your attention in Packet Tracer, along with their explanation.
-    3. (Optional) Write about your experiments.
+- `solution/pkt/solution.pkt`, your Packet Tracer file, with the two computers working
+- `solution/README.md`, where you
+    1. Show a screenshot from Packet Tracer that proves Mia's computer answers Leo's computer, and one that proves Leo's computer answers Mia's.
+    2. Justify the decisions you took to solve the problem and build the network.
+    3. (Optional) Show the things that caught your attention in Packet Tracer, along with their explanation.
+    4. (Optional) Write about your experiments.
 
 # Useful material
 

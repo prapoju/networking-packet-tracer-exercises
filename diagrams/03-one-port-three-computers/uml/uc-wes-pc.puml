@@ -1,0 +1,11 @@
+@startuml uc-wes-pc
+' Purpose of Wes's computer.
+left to right direction
+actor "Reel repairer" as R
+rectangle "Wes's computer" {
+  usecase "Check whether a spare part is in stock" as UC1
+  usecase "Log each repair and its price" as UC2
+}
+R --> UC1
+R --> UC2
+@enduml

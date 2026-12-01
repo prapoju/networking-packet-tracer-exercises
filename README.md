@@ -16,6 +16,7 @@ Packet Tracer is a free network simulator made by Cisco. Instead of buying real 
 - [Nadia's whiteboard](00-nadias-whiteboard/)
 - [No players found](01-no-players-found/)
 - [Can't reach the back office](02-cant-reach-the-back-office/)
+- [One port, three computers](03-one-port-three-computers/)
 # Project structure
 ```
 .

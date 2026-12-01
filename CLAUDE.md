@@ -102,6 +102,7 @@ Print the minimum light radius d, needed to light the whole street. The answer w
 - Don't exaggerate address details. Name a place once and simply ("a bakery", "Harbor Hill Dental"), without piling on street names.
 - Use metaphors, rhetorical questions and similar devices to make the text interesting. The purpose is engagement: the reader should want to keep reading. Never use them to romanticize the situation or spell out a moral.
 - Invent currencies. Never use real ones like dollars or euros. Harbor Hill uses **corins** ("650 corins").
+- Every level README starts with a rent bar: how much of the 650 rent Jax has at the start of the level, and what this level's job pays. Add the level to `img/rent-bar.py` and run it.
 - Use first names only. No titles like "Dr." or "Mrs.", and no last names ("Megan", not "Dr. Megan Brooks").
 - Always give people invented names. Every client, employee or relative in a scenario gets a name, never "a user" or "the receptionist" on their own.
 - Always use invented town names in English (simple and realistic, like "Harbor Hill"). Never use real cities or towns. Each scenario happens in a named place.
@@ -147,6 +148,12 @@ Print the minimum light radius d, needed to light the whole street. The answer w
 - Number the problems, each with its own heading ("## Problem 1: Only Rachel can print") and one paragraph.
 - Keep each problem natural and simple: where something is, why that's a problem, and what people do about it today.
 - After the problems, add a "## Constraints" subsection: what the learner has to work with, like the equipment the client already bought.
+
+## "Your task" and "Deliverables" sections
+
+- "Your task" comes right after "The problem". Write it as a few bullet points: the goal, the Packet Tracer devices to use, and any fixed settings. Never a numbered procedure.
+- "Deliverables" comes right after "Your task". It is the only section about what to hand in: no separate "What <client> wants" section and no subsections.
+- It lists `solution/pkt/solution.pkt` and `solution/README.md`. What the client wants goes inside the `solution/README.md` items, as evidence to show ("Show a screenshot from Packet Tracer that proves Theo's computer answers Wes's computer") or something to explain or give the client.
 
 ## "Concepts you need to know" section
 

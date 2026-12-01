@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 96" width="600" height="96" font-family="Comic Sans MS, Comic Neue, Chalkboard SE, cursive" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="600" height="96" fill="#4cc9f0" stroke="#000" stroke-width="6"/>
+  <text x="20" y="28" font-size="18" font-weight="bold" fill="#000">RENT, DUE ON THE 1ST</text>
+  <text x="580" y="28" font-size="18" font-weight="bold" fill="#000" text-anchor="end">410 / 650</text>
+  <rect x="20" y="40" width="560" height="34" fill="#fff"/>
+  <rect x="20" y="40" width="353.2" height="34" fill="#38b000"/>
+  
+  <rect x="20" y="40" width="560" height="34" fill="none" stroke="#000" stroke-width="4"/>
+  <line x1="373.2" y1="40" x2="373.2" y2="74" stroke="#000" stroke-width="3"/>
+</svg>

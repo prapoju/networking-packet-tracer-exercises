@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="../img/00-nadias-whiteboard/rent-bar.svg" width="500" alt="Rent bar: 410 of the 650 rent saved">
+</p>
+
 # Introduction
 
 You're **Jax**, 24 years old. You live in Harbor Hill, a fishing town of about 9,000 people. You rent a one-bedroom apartment over a bakery. The heater only works on the lowest setting, and the landlord hasn't called back about it.
@@ -68,9 +72,9 @@ The two computers on Nadia's whiteboard know nothing about each other. Whatever 
 
 # Your task
 
-Design a way for A and B to exchange messages.
+- Design a way for A and B to exchange messages.
 
-# What to deliver
+# Deliverables
 
 A drawing of your design, ready to show Nadia on Monday. I suggest [draw.io](https://app.diagrams.net/), but any drawing tool works. The drawing must show these things.
 
