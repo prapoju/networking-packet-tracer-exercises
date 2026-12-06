@@ -113,6 +113,8 @@ Every level README has these sections, in this order:
    - A) Experiments that allowed you to solve the problem.
    - B) Reasoning and conclusions you came to from the experiments.
    - C) Solution: the decisions you made, and explanations of some of the behaviors you saw.
+   - D) Theoretical questions: questions you consider important and that you learned while solving the problem.
+   - E) Problem-solving questions: questions about solving problems in hypothetical scenarios.
 6. **`# Concepts you need to know`**: see below.
 
 ## Deployment diagram
