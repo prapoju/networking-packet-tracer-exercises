@@ -110,11 +110,11 @@ Every level README has these sections, in this order:
 3. **`# The problem`**: one line, then the goals as bullets. For example: "Arrange the network so that:" followed by "* A can reach B." and "* B can reach A."
 4. **`# Constraints`**: bullets. What can't be changed, the Packet Tracer devices to use, and what's available.
 5. **`# Deliverables`**: `solution/pkt/solution.pkt` and `solution/README.md`. For the README, only suggest this structure:
-   - A) Experiments that allowed you to solve the problem.
-   - B) Reasoning and conclusions you came to from the experiments.
-   - C) Solution: the decisions you made, and explanations of some of the behaviors you saw.
-   - D) Theoretical questions: questions you consider important and that you learned while solving the problem.
-   - E) Problem-solving questions: questions about solving problems in hypothetical scenarios.
+   - **A) Experiments:** each test you ran in Packet Tracer. What you set up, what you did (for example, a ping from A to B), and what happened, with a screenshot.
+   - **B) Reasoning and conclusions:** what you concluded from each experiment and why. Include the conclusions that turned out wrong, and what proved them wrong.
+   - **C) Solution:** the final network. Each decision you made (a setting, a cable, a device) and why, plus explanations of the behaviors you saw in Packet Tracer.
+   - **D) Theoretical questions:** questions about concepts you learned while solving the problem and consider important, with your answers. For example: "What is a default gateway?"
+   - **E) Problem-solving questions:** questions about hypothetical scenarios that change part of the problem, with your answers. For example: "If B had no default gateway, could A still ping B?"
 6. **`# Concepts you need to know`**: see below.
 
 ## Deployment diagram
