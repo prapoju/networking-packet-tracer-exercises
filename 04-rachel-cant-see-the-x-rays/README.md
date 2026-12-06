@@ -67,29 +67,3 @@ Patients and insurers often ask for copies of X-rays. Rachel's computer isn't co
     2. Justify the settings you gave each port of the router.
     3. Explain why the switch from Gull Point Tackle wouldn't have been enough here.
     4. (Optional) Write about your experiments.
-
-# Useful material
-
-- [Packet Tracer help: routers](https://tutorials.ptnetacad.net/help/default/devicesAndModules_routers.htm)
-- [Packet Tracer help: connections and links](https://tutorials.ptnetacad.net/help/default/connectionsLinks.htm)
-- [Packet Tracer help: simulation mode](https://tutorials.ptnetacad.net/help/default/mode_simulation.htm)
-
-# Concepts you need to know
-
-## Networking concepts
-
-- What is a router?
-- What is a default gateway?
-- How does Rachel's computer decide whether to send a packet straight to its destination or to its default gateway?
-- Why can't Rachel's computer reach the X-ray computer through a switch, with the settings on their stickers?
-- Which IP address does a router port need, to be the default gateway of the computer plugged into it?
-- Why does each port of a router belong to a different network?
-
-## Packet Tracer
-
-- How do I add a 1941 router in Packet Tracer?
-- Which type of cable connects Rachel's computer straight to a port of the router?
-- How do I give an IP address to a port of a router in Packet Tracer?
-- How do I check, in Packet Tracer, whether a port of the router is turned on?
-- How do I check, from Rachel's computer, that the X-ray computer answers?
-- How do I see, in simulation mode, which device a packet from Rachel's computer goes to first?
