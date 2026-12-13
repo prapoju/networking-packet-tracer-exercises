@@ -1,0 +1,11 @@
+@startuml office-today
+' Level 05: one office network. R1 and S have fixed settings; the PCs have none.
+node "R1 (1941)\nG0/0: IP 192.168.20.1\nmask 255.255.255.0" as R1
+node "Switch 1 (2960)\nfactory settings" as SW
+node "S (Server-PT)\nIP 192.168.20.2\nmask 255.255.255.0\ngateway 192.168.20.1" as S
+node "A (PC-PT)\nno settings" as A
+node "B (PC-PT)\nno settings\nnot connected yet" as B
+R1 -- SW
+S -- SW
+SW -- A
+@enduml

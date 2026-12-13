@@ -115,7 +115,8 @@ Every level README has these sections, in this order:
    - **C) Solution:** the final network. Each decision you made (a setting, a cable, a device) and why, plus explanations of the behaviors you saw in Packet Tracer.
    - **D) Theoretical questions:** questions about concepts you learned while solving the problem and consider important, with your answers. For example: "What is a default gateway?"
    - **E) Problem-solving questions:** questions about hypothetical scenarios that change part of the problem, with your answers. For example: "If B had no default gateway, could A still ping B?"
-6. **`# Concepts you need to know`**: see below.
+
+Don't add a "Concepts you need to know" section or any list of concepts to research. I find the concepts I need myself.
 
 ## Deployment diagram
 
@@ -124,19 +125,6 @@ Every level README has these sections, in this order:
 - Show the devices the learner already has, even if they aren't connected yet.
 - Never show source file names or paths in the README.
 
-## "Concepts you need to know" section
-
-- Every level README ends with this section. It lists the concepts the learner needs, split into these subsections, in this order:
-  1. Networking concepts
-  2. Packet Tracer
-  3. Python (only if the assignment uses it)
-  4. Bash (only if the assignment uses it)
-- Each subsection is one flat list of short questions the learner researches, with no nesting or sub-headings: "What is...?", "How do I...?". Never give answers, steps or the solution.
-- Only include questions that are almost absolutely necessary to solve the problem. Leave out background, like why an IP address has four numbers.
-- Make every question modular: it covers one thing, stands on its own and names its subject instead of saying "it".
-- Order the questions from the most basic to the most specific, and tie them to the scenario's devices ("Which type of Ethernet cable connects A to the switch?").
-- Don't drop commands like `ping` or `ipconfig` in as unexplained tools. Ask about the need instead ("How do I check, from A, that B answers?"), and let the learner find the command.
-
 ## Solution file
 
 - Leave `solution/README.md` alone. I format it the way I want. Don't edit it, format it, move its images or add sections to it, unless I explicitly ask for a specific change.
@@ -144,7 +132,7 @@ Every level README has these sections, in this order:
 ## Exam mode
 
 - When the user says they started an assignment, you're in exam mode until they submit `solution/README.md` for review.
-- In exam mode, never reveal answers: no solutions, no steps, no configurations, no IP addresses to use, no cable types, no command names the questions ask them to find, and no definitions of the concepts the questions ask them to find.
+- In exam mode, never reveal answers: no solutions, no steps, no configurations, no IP addresses to use, no cable types, no command names and no definitions of the concepts they need to find.
 - You may clarify what the problem statement means, point to the reading (book sections, search terms), and answer with a guiding question.
 - Be flexible. When I've already tried something and ask "is this right?", or when I'm stuck or frustrated, confirm or correct it and explain why. The goal is learning, not passing a test. Still don't hand me the whole solution before I've tried.
 - When they submit, review their reasoning and answers, then leave exam mode.
