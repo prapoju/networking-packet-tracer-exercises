@@ -38,7 +38,7 @@ Claude explained to me that the router had the port down by default. After I tur
 
 ### 2) Straight-through cable
 
-* PCs and routers are the same type of device for the cable rule, so the classic choice is a crossover cable. Straight-through cables also work here, because the 1941's Gigabit Ethernet ports support Auto-MDIX.
+* PCs and routers are the same type of device for the cable rule, so the classic choice is a crossover cable.
 
 ## Explanations
 
@@ -58,13 +58,34 @@ Claude explained to me that the router had the port down by default. After I tur
 
 * We want to send a packet between two devices that are in different networks. Which device could we use?
 * How do we tell a computer to use X as the router's IP address?
+* A is connected to B. A says that its port is down. Where is the problem?
+* Explain why switches work out of the box, whereas routers don't.
 
 # Conceptual questions
 
 * What is a default gateway?
-* Does a router have IP addresses?
+* When A wants to send a packet to B, and A and B are in different networks, the default gateway works as an intermediate station. What would be the upsides and downsides of temporarily setting the packet's destination IP address to the gateway's IP address?
+* Why does a router have an IP address?
 * Does a router have a MAC address?
 * What is a link segment?
 * What is a link integrity test?
 * What is autonegotiation?
-* What is a router?
+
+## Answers
+
+1. **We want to send a packet between two devices that are in different networks. Which device could we use?**
+   A router.
+2. **How do we tell a computer to use X as the router's IP address?**
+   By assigning X as the default gateway address.
+3. **A is connected to B. A says that its port is down. Where is the problem?**
+   The problem could be in A, B, or the cable. Ports are down when link integrity tests fail, which can happen for a number of reasons.
+4. **Explain why switches work out of the box, whereas routers don't.**
+   Routers are at layer 3 in the OSI model, thus we need to assign them IP addresses. On the other hand, connecting networks without doing an appropriate security configuration might be risky.
+5. **What is a default gateway?**
+   It's the IP address of the temporary station where packets that don't belong to a host's network are sent.
+6. **When A wants to send a packet to B, and A and B are in different networks, the default gateway works as an intermediate station. A never writes information about next hop destinations in the packet. What would be the upsides and downsides of temporarily setting the packet's destination IP address to the gateway's IP address?**
+   * Downsides:
+     * It could become a bottleneck in a network with a lot of traffic, or in a big intranetwork.
+     * It would mean developing a whole new protocol to standardize the process.
+   * Upsides:
+     * It would make it easier to debug and detect errors if we develop this new protocol. 
