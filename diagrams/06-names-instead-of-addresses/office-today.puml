@@ -1,0 +1,10 @@
+@startuml office-today
+' Level 06: one network. A, B and S have fixed IP addresses; nothing knows any names yet.
+node "A (PC-PT)\nIP 192.168.30.10\nmask 255.255.255.0" as A
+node "B (PC-PT)\nIP 192.168.30.20\nmask 255.255.255.0" as B
+node "S (Server-PT)\nIP 192.168.30.2\nmask 255.255.255.0" as S
+node "Switch 1 (2960)\nfactory settings" as SW
+A -- SW
+B -- SW
+S -- SW
+@enduml
